@@ -1,9 +1,7 @@
 **QRコードを読み取った後は、このページをお気に入り登録してください。**
 ## 目次
-- [各部名称](https://github.com/nigameme/1.4.2/wiki#各部名称)
-- [使い方](https://github.com/nigameme/1.4.2/wiki#使い方)
-- [注意事項](https://github.com/nigameme/1.4.2/wiki#注意事項)
-- [自動化機能](https://github.com/nigameme/1.4.2/wiki#自動化機能)
+- [[使い方]]
+
 
 ## 各部名称
 
